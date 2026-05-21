@@ -1,0 +1,2 @@
+env/
+git rm -r --cached nom_du_dossier
